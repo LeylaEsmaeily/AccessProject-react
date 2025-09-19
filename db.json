@@ -1,0 +1,621 @@
+{
+  "whyAccess": [
+    {
+      "id": 1,
+      "img": "https://s34.picofile.com/file/8487010726/icon2.png",
+      "title": "مشاوره تخصصی برای خرید محصول",
+      "description": "برای خرید هر محصول با تیم دسترسی در ارتباط باشید تا بهترین انتخاب رو انجام دهید."
+    },
+    {
+      "id": 2,
+      "img": "https://s34.picofile.com/file/8487010718/icon1.png",
+      "title": "قیمت مناسب با بالاترین کیفیت",
+      "description": "گروه دسترسی در تلاش است که کالای با کیفیت را با مناسب‌ترین قیمت به دست شما برساند."
+    },
+    {
+      "id": 3,
+      "img": "https://s34.picofile.com/file/8487010734/icon3.png",
+      "title": "ارسال سریع",
+      "description": "ارسال از طریق تیپاکس، پست پیشتاز و پیک موتوری (ویژه تهران) صورت می گیرد."
+    },
+    {
+      "id": 4,
+      "img": "https://s34.picofile.com/file/8487010742/icon4.png",
+      "title": "امکان خرید حضوری",
+      "description": "مشتری گرامی جهت خرید حضوری می‌توانید به آدرس مندرج در پایین سایت مراجعه نمایید."
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "img": "https://s34.picofile.com/file/8487011526/banner_dastresi_2_min.png",
+      "alt": "اسلایدر اول",
+      "link": "https://www.dastresi.com/brands/8"
+    },
+    {
+      "id": 2,
+      "img": "https://s34.picofile.com/file/8487011534/banner_dastresi_4_min.jpg",
+      "alt": "اسلایدر دوم",
+      "link": "https://www.dastresi.com/products/Charging-Cable"
+    },
+    {
+      "id": 3,
+      "img": "https://s34.picofile.com/file/8487011492/banner_dastresi_1.jpg",
+      "alt": "اسلایدر سوم",
+      "link": "https://www.dastresi.com/brands/39"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "شارژر رومیزی 140 واتی الدینیو مدل ...",
+      "category": "شارژر رومیزی",
+      "price": 2295000,
+      "oldPrice": null,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010976/Q4010_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "title": "جت فن 150 واتی گرین مدل Green Lion...",
+      "category": "انواع گجت های جذاب",
+      "price": null,
+      "oldPrice": null,
+      "available": false,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010892/JETFAN_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "title": "پاوربانک 27600 میلی آمپر 130 واتی ...",
+      "category": "پاوربانک و جامپ استارتر",
+      "price": 6810000,
+      "oldPrice": 6950000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010942/ORAIMO725_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "title": "شارژر دیواری 20 واتی به همراه کابل...",
+      "category": "شارژر دیواری",
+      "price": 950000,
+      "oldPrice": null,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010884/ANKER2348_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "title": "پاوربانک 50000 میلی آمپر 22.5 واتی...",
+      "category": "پاوربانک و جامپ استارتر",
+      "price": null,
+      "oldPrice": null,
+      "available": false,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010876/50GREEN_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "title": "کابل شارژ مگنتی تایپ سی به لایتنین...",
+      "category": "کابل شارژ تایپ سی به لایتنینگ",
+      "price": 550000,
+      "oldPrice": 580000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010926/MCDODO_2010_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 7,
+      "title": "پاوربانک وایرلس شارژ سولار 27000 م...",
+      "category": "پاوربانک و جامپ استارتر",
+      "price": 3685000,
+      "oldPrice": 3900000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010968/POWEROLOGY_PPCHA77_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 8,
+      "title": "ماساژور توپی گرین مدل Green Lion G...",
+      "category": "انواع گجت های جذاب",
+      "price": null,
+      "oldPrice": null,
+      "available": false,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010918/MASSAGE_BALL_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 9,
+      "title": "جویسر 600 میلی لیتر گرین مدل Green...",
+      "category": "لوازم خانگی و شخصی",
+      "price": 2390000,
+      "oldPrice": null,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010900/juser_green7_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 10,
+      "title": "پمپ باد گرین INFLATOR مدل Green Li...",
+      "category": "انواع گجت های جذاب",
+      "price": 1850000,
+      "oldPrice": 2630000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487010950/POMP_GREEN_11.jpg",
+      "link": "#"
+    },
+    {
+      "id": 11,
+      "title": "رابط برق USB دار 65 واتی الدینیو م...",
+      "category": "رابط برق و USB",
+      "price": 1947000,
+      "oldPrice": null,
+      "available": true,
+      "colorDots": ["#040bd7"],
+      "image": "https://s34.picofile.com/file/8487010984/SE3338_11.jpg",
+      "link": "#"
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "title": "خرید بهترین هندزفری سیمی تا ۵۰۰ تومان",
+      "link": "/article/Buy-the-best-wired-handsfree500",
+      "img": "https://s34.picofile.com/file/8487010826/wired_handsfree_phone_dastresi.jpg",
+      "alt": "خرید بهترین هندزفری سیمی تا ۵۰۰ تومان"
+    },
+    {
+      "id": 2,
+      "title": "معرفی ۵ مدل از بهترین میکروفون بویا",
+      "link": "/article/best-smelling-microphone",
+      "img": "https://s34.picofile.com/file/8487010768/best_smelling_microphone_dastres.jpg",
+      "alt": "بهترین مدل های میکروفون بویا"
+    },
+    {
+      "id": 3,
+      "title": "راهنمای خرید بهترین میکروفون زیر ۱ میلیون تومان",
+      "link": "/article/Microphone-under-1-million",
+      "img": "https://s34.picofile.com/file/8487010784/Microphone_under_1_millionArtboa.jpg",
+      "alt": "راهنمای خرید میکروفون زیر ۱ میلیون"
+    },
+    {
+      "id": 4,
+      "title": "بهترین هارد اکسترنال SSD: سرعت و امنیت در کنار هم!",
+      "link": "/article/best-external-SSD-hard-drive",
+      "img": "https://s34.picofile.com/file/8487010792/ssd_external_dastresi_Artboard1.jpg",
+      "alt": "بهترین هارد اکسترنال ssd"
+    },
+    {
+      "id": 5,
+      "title": "چرا آیفون من شارژ نمی‌شود؟ راهنمای رفع مشکل",
+      "link": "/article/Why-iPhone-is-not-charging",
+      "img": "https://s34.picofile.com/file/8487010818/Why_iPhone_is_not_charging_dast.jpg",
+      "alt": "چرا آیفون من شارژ نمی‌شود؟"
+    },
+    {
+      "id": 6,
+      "title": "کابل MFi چیست؟",
+      "link": "/article/mfi-apple",
+      "img": "https://s34.picofile.com/file/8487010800/what_is_mfi_apple_dastresi_Artboard1copy3.jpg",
+      "alt": "کابل MFi چیست؟"
+    },
+    {
+      "id": 7,
+      "title": "شارژ بی‌ سیم در برابر شارژ با کابل",
+      "link": "/article/wireless-charging-vs-charger",
+      "img": "https://s34.picofile.com/file/8487010834/wireless_charging_vs_charger_dastresiArtboard1.jpg",
+      "alt": "شارژ بی‌ سیم در برابر شارژ با کابل"
+    },
+    {
+      "id": 8,
+      "title": "بهترین کابل شارژ برای آیفون",
+      "link": "/article/IPhone-Cable-Shopping-Guide",
+      "img": "https://s34.picofile.com/file/8487010776/iphone_cable_charger_dastresiArtboard1.jpg",
+      "alt": "بهترین کابل شارژ برای آیفون"
+    }
+  ],
+  "menus": [
+    { "title": "خانه", "link": "/" },
+    {
+      "title": "لوازم جانبی موبایل و کامپیوتر",
+      "subMenus": [
+        "ماوس و کیبورد و پدموس",
+        "اسپیکر",
+        "تجهیزات ذخیره سازی",
+        "هولدر و نگهدارنده",
+        "کابل شارژ",
+        "آداپتور و شارژر",
+        "هندزفری و هدست، میکروفن",
+        "پاوربانک وجامپ استارتر",
+        "دسته بازی و خنک کننده موبایل",
+        "انواع تبدیل برق",
+        "کابل و دانگل انتقال تصویر",
+        "انواع هاب",
+        "فن خنک کننده کامپیوتر",
+        "قاب و گلس"
+      ]
+    },
+    {
+      "title": "کابل مبدل-رابط",
+      "subMenus": [
+        "کابل HDMI",
+        "کابل پرینتر",
+        "کابل هارد اکسترنال",
+        "انواع رابط و تبدیل",
+        "کابل AUX",
+        "کابل 2 به 1 صدا",
+        "کابل اپتیکال",
+        "کابل و فیش OTG"
+      ]
+    },
+    {
+      "title": "لوازم تولید محتوا",
+      "subMenus": ["میکروفن", "رینگ لایت و پایه"]
+    },
+    {
+      "title": "لوازم شبکه",
+      "subMenus": ["مودم-روتر", "هاب شبکه", "مودم همراه", "لوازم جانبی"]
+    },
+    {
+      "title": "کنسول بازی و لوازم جانبی",
+      "subMenus": [
+        "کیف",
+        "کنسول",
+        "موس و کیبورد",
+        "دسته بازی",
+        "هندزفری و هدست",
+        "شارژر دسته بازی"
+      ]
+    },
+    {
+      "title": "لوازم خانگی و شخصی",
+      "subMenus": [
+        "انواع گجت های جذاب",
+        "باتری و شارژر",
+        "اندروید باکس و گیرنده دیجیتال",
+        "آنتن رومیزی",
+        "مچ بند و ساعت هوشمند",
+        "محصولات کمبو",
+        "رابط برق و USB",
+        "اف ام پلیر"
+      ]
+    },
+    { "title": "برندها", "type": "brands" }
+  ],
+  "brands": [
+    { "fa": "هایلو", "en": "Haylou", "link": "/brands/haylo" },
+    { "fa": "دای هارد", "en": "Die Hard", "link": "/brands/24" },
+    { "fa": "اسکال کندی", "en": "SkullCandy", "link": "/brands/91" },
+    { "fa": "اپل", "en": "Apple", "link": "/brands/49" },
+    { "fa": "کملیون", "en": "Camelion", "link": "/brands/21" },
+    { "fa": "کلومن پلاس", "en": "Koluman Plus", "link": "/brands/55" },
+    { "fa": "یسیدو", "en": "yesido", "link": "/brands/yesido" },
+    { "fa": "نزتک", "en": "Naztech", "link": "/brands/34" },
+    { "fa": "پرووان", "en": "ProOne", "link": "/brands/16" },
+    { "fa": "ال دی نیو", "en": "Ldnio", "link": "/brands/Ldnio" },
+    { "fa": "دوراسل", "en": "Duracell", "link": "/brands/66" },
+    { "fa": "سومو", "en": "Somo", "link": "/brands/somo" },
+    { "fa": "بیسوس", "en": "Baseus", "link": "/brands/Baseus" },
+    { "fa": "بویا", "en": "Boya", "link": "/brands/Boya" },
+    { "fa": "مک دودو", "en": "Mcdodo", "link": "/brands/mcdodo" },
+    { "fa": "پاورولوژی", "en": "Powerology", "link": "/brands/powerology" },
+    { "fa": "راوپاور", "en": "Ravpower", "link": "/brands/ravpower" },
+    { "fa": "آکی", "en": "Aukey", "link": "/brands/Aukey" },
+    { "fa": "انکر", "en": "Anker", "link": "/brands/anker" },
+    { "fa": "آینوبن", "en": "inoben", "link": "/brands/inoben" },
+    { "fa": "مومکس", "en": "Momax", "link": "/brands/momax" },
+    { "fa": "وسترن دیجیتال", "en": "Western Digital", "link": "/brands/wd" },
+    { "fa": "شیائومی", "en": "Xiaomi", "link": "/brands/xiaomi" },
+    { "fa": "پاناسونیک", "en": "Panasonic", "link": "/brands/panasonic" },
+    { "fa": "نیکین", "en": "Neekin", "link": "/brands/neekin" },
+    { "fa": "پایونیر", "en": "Pioneer", "link": "/brands/pioneer" },
+    { "fa": "جی پی", "en": "GP", "link": "/brands/gp" },
+    { "fa": "ای فورتک", "en": "A4tech", "link": "/brands/a4tech" },
+    { "fa": "وان مور", "en": "1more", "link": "/brands/1more" },
+    { "fa": "مکسل", "en": "Maxell", "link": "/brands/maxell" }
+  ],
+  "footer": {
+    "contact": "021-33902646",
+    "workHours": "شنبه تا چهارشنبه 10 الی 18، پنجشنبه 10 الی 16",
+    "address": "تهران - میدان امام خمینی - پاساژ لباف - همکف - پلاک 3 - فروشگاه بدیع",
+    "about": "فروشگاه دسترسی فعالیت خود را از سال 1389 به صورت فروش فیزیکی کالا در حوزه لوازم جانبی کامپیوتر و موبایل در تهران شروع کرد و از سال 1398 از طریق پیج اینستاگرام وارد فروش آنلاین شد و به خاطر ارائه کالای اصلی و مشاوره های دقیق در بازه بسیار کوتاهی توانست اعتماد بسیاری از مشتریانش را جلب کند و سرانجام در سال 1399 فروش از طریق سایت را هم به فعالیت های خود اضافه کرد تا اینکه بتواند با بررسی دقیق کالاها انتخاب صحیح شما را به ارمغان آورد. و امروز دسترسی فعالیت خود را در زمینه آداپتور موبایل، کابل شارژ، پاوربانک، ساعت هوشمند، هندزفری و هدست، لوازم گیمینگ، باتری و شارژر، لوازم شبکه، تجهیزات ذخیره سازی، گیرنده دیجیتال و هزاران گجت جذاب ادامه میدهد.",
+    "quickLinks": [
+      { "title": "باشگاه مشتریان", "link": "/customer-club" },
+      { "title": "سوالات متداول", "link": "/faq" },
+      { "title": "بلاگ", "link": "/blog" },
+      { "title": "شرایط و قوانین", "link": "/terms" },
+      { "title": "ارتباط ما", "link": "/contact" },
+      { "title": "درباره ما", "link": "/about" }
+    ],
+    "socials": [
+      {
+        "title": "Instagram",
+        "link": "https://www.instagram.com/dastresii",
+        "icon": "https://s34.picofile.com/file/8487011576/instagram.png"
+      }
+    ],
+    "logo": "https://s34.picofile.com/file/8487011584/logo.png",
+    "chatIcon": "https://s34.picofile.com/file/8487011468/12.jpg",
+    "trustSeal": {
+      "link": "https://trustseal.enamad.ir/?id=459575&Code=4u4bb1mwWD7m6bFkyaB3VmkLmc3DeldU",
+      "image": "https://s34.picofile.com/file/8487011450/2.jpg"
+    },
+    "copyRight": "تمامی حقوق این سایت محفوظ و متعلق به فروشگاه اینترنتی دسترسی می‌باشد."
+  },
+  "dailyDeals": [
+    {
+      "id": 1,
+      "href": "#",
+      "img": "https://s34.picofile.com/file/8487010642/anker_a3878_11.jpg",
+      "title": "هندزفری بلوتوثی ورزشی SoundCore V40i انکر مدل Anker A3878",
+      "oldPrice": "6250000",
+      "discount": "360000",
+      "price": "5890000"
+    },
+    {
+      "id": 2,
+      "href": "#",
+      "img": "https://s34.picofile.com/file/8487010676/POWEROLOGY063_11.jpg",
+      "title": "پاوربانک وایرلس شارژ مگ سیف 5000 میلی آمپر پاورولوژی مدل Powerology PP063",
+      "oldPrice": "1910000",
+      "discount": "300000",
+      "price": "1610000"
+    },
+    {
+      "id": 3,
+      "href": "#",
+      "img": "https://s34.picofile.com/file/8487010684/powerology_sm02_11.jpg",
+      "title": "ماساژور تفنگی پاورولورژی Powerology Full Body Massage Gun PSM02",
+      "oldPrice": "5890000",
+      "discount": "400000",
+      "price": "5490000"
+    },
+    {
+      "id": 4,
+      "href": "#",
+      "img": "https://s34.picofile.com/file/8487010650/JUMP_GREEN_11.jpg",
+      "title": "جامپ استاتر و پمپ باد گرین مدل Green Lion GN12VJUSTBK",
+      "oldPrice": "9690000",
+      "discount": "2000000",
+      "price": "7690000"
+    },
+    {
+      "id": 5,
+      "href": "#",
+      "img": "https://s34.picofile.com/file/8487010668/PN3080_1.jpg",
+      "title": "قلم هوشمند مک دودو مدل Mcdodo Pn-3080",
+      "oldPrice": "1615000",
+      "discount": "200000",
+      "price": "1415000"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "href": "/products/Charging-Cable",
+      "img": "https://s34.picofile.com/file/8487010542/cable.png",
+      "alt": "کابل شارژ"
+    },
+    {
+      "id": 2,
+      "href": "/products/Charger",
+      "img": "https://s34.picofile.com/file/8487010526/adaptor.png",
+      "alt": "آداپتور و شارژر"
+    },
+    {
+      "id": 3,
+      "href": "/products/PowerBank",
+      "img": "https://s34.picofile.com/file/8487010600/powerbank.png",
+      "alt": "پاوربانک و جامپ استارتر"
+    },
+    {
+      "id": 4,
+      "href": "/products/headset",
+      "img": "https://s34.picofile.com/file/8487010568/handsfree.png",
+      "alt": "هندزفری و هدست"
+    },
+    {
+      "id": 5,
+      "href": "/products/holders",
+      "img": "https://s34.picofile.com/file/8487010576/HolderNegahdarande.png",
+      "alt": "هولدر و نگهدارنده"
+    },
+    {
+      "id": 6,
+      "href": "/products/132",
+      "img": "https://s34.picofile.com/file/8487010592/mobadelorabet.png",
+      "alt": "کابل - مبدل - رابط"
+    },
+    {
+      "id": 7,
+      "href": "/products/battery",
+      "img": "https://s34.picofile.com/file/8487010534/battery.png",
+      "alt": "باتری و شارژر"
+    },
+    {
+      "id": 8,
+      "href": "/products/177",
+      "img": "https://s34.picofile.com/file/8487010550/gaming.png",
+      "alt": "کنسول بازی و لوازم جانبی"
+    }
+  ],
+  "brands2": [
+    {
+      "id": 1,
+      "href": "/brands/inoben",
+      "img": "https://s34.picofile.com/file/8487010418/inoben.jpg",
+      "alt": "آینوبن"
+    },
+    {
+      "id": 2,
+      "href": "/brands/ravpower",
+      "img": "https://s34.picofile.com/file/8487010484/Untitled_159.jpg",
+      "alt": "راوپاور"
+    },
+    {
+      "id": 3,
+      "href": "/brands/mcdodo",
+      "img": "https://s34.picofile.com/file/8487010450/mc.jpg",
+      "alt": "مک دودو"
+    },
+    {
+      "id": 4,
+      "href": "/products?brands[0]=21",
+      "img": "https://s34.picofile.com/file/8487010442/logp.jpg",
+      "alt": "کملیون"
+    },
+    {
+      "id": 5,
+      "href": "/brands/powerology",
+      "img": "https://s34.picofile.com/file/8487010426/logo.jpg",
+      "alt": "پاورولوژی"
+    },
+    {
+      "id": 6,
+      "href": "/brands/AceFast",
+      "img": "https://s34.picofile.com/file/8487010476/Untitled_1.jpg",
+      "alt": "ایس فست"
+    },
+    {
+      "id": 7,
+      "href": "/brands/anker",
+      "img": "https://s34.picofile.com/file/8487010434/logo_1.jpg",
+      "alt": "انکر"
+    }
+  ],
+  "bestSellingProducts": [
+    {
+      "id": 1,
+      "title": "باتری قلمی 10تایی شیائومی مدل Xiao...",
+      "category": "باتری آلکالاین",
+      "price": 269000,
+      "oldPrice": null,
+      "available": true,
+      "colorDots": ["#0000FF"],
+      "image": "https://s34.picofile.com/file/8487011326/battrey_xiaomi_11.jpg",
+      "link": "/product/Xiaomi-ZI5"
+    },
+    {
+      "id": 2,
+      "title": "کیبورد بلوتوثی مافی مدل Mofii Phoe...",
+      "category": "ماوس و کیبورد و پدموس",
+      "price": 2390000,
+      "oldPrice": 2590000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487011384/Untitled_1.jpg",
+      "link": "/product/Mofii-Phoenix"
+    },
+    {
+      "id": 3,
+      "title": "هندزفری بلوتوثی ورزشی القایی پاورو...",
+      "category": "هندزفری بلوتوث دو گوش",
+      "price": 2800000,
+      "oldPrice": 3100000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487011292/0088_1.jpg",
+      "link": "/product/Powerology-Pwlau008"
+    },
+    {
+      "id": 4,
+      "title": "شارژر دیواری گان 100 واتی الدینیو ...",
+      "category": "شارژر دیواری",
+      "price": 2280000,
+      "oldPrice": 3280000,
+      "available": true,
+      "colorDots": ["#000000", "#FFFFFF"],
+      "image": "https://s34.picofile.com/file/8487011392/Untitled_1_v2.jpg",
+      "link": "/product/Ldnio-Q408"
+    },
+    {
+      "id": 5,
+      "title": "هندزفری بلوتوثی A30i انکر مدل Anke...",
+      "category": "هندزفری بلوتوث دو گوش",
+      "price": null,
+      "oldPrice": null,
+      "available": false,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487011318/ANKER3958_22.jpg",
+      "link": "/product/Anker-A3958"
+    },
+    {
+      "id": 6,
+      "title": "هاب تایپ سی 6 کاره انکر مدل Anker ...",
+      "category": "انواع گجت های جذاب",
+      "price": null,
+      "oldPrice": null,
+      "available": false,
+      "colorDots": ["#C0C0C0", "#000000"],
+      "image": "https://s34.picofile.com/file/8487011300/8363ANKER_11.jpg",
+      "link": "/product/Anker-A8363"
+    },
+    {
+      "id": 7,
+      "title": "جامپ استاتر و پمپ باد گرین مدل Gre...",
+      "category": "انواع گجت های جذاب",
+      "price": 7690000,
+      "oldPrice": 9690000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487011350/JUMP_GREEN_11.jpg",
+      "link": "/product/Green-GN12VJUSTBK"
+    },
+    {
+      "id": 8,
+      "title": "پمپ باد گرین INFLATOR مدل Green Li...",
+      "category": "انواع گجت های جذاب",
+      "price": 1850000,
+      "oldPrice": 2630000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487011376/POMP_GREEN_11.jpg",
+      "link": "/product/Green-GNTYIRNFBK"
+    },
+    {
+      "id": 9,
+      "title": "شارژر دیواری 67 واتی گان با کابل ت...",
+      "category": "شارژر دیواری",
+      "price": 1997000,
+      "oldPrice": 2352000,
+      "available": true,
+      "colorDots": ["#000000"],
+      "image": "https://s34.picofile.com/file/8487011368/MCDODO_4100_11.jpg",
+      "link": "/product/Mcdodo-CH410"
+    },
+    {
+      "id": 10,
+      "title": "شارژر دیواری 25 وات هادرون مدل Had...",
+      "category": "شارژر دیواری",
+      "price": 595000,
+      "oldPrice": 625000,
+      "available": true,
+      "colorDots": ["#000000", "#FFFFFF"],
+      "image": "https://s34.picofile.com/file/8487011342/HADRON_25W_22.jpg",
+      "link": "/product/Hadron-C1011"
+    },
+    {
+      "id": 11,
+      "title": "باتری نیم قلم 10 تایی شیائومی مدل ...",
+      "category": "باتری آلکالاین",
+      "price": 269000,
+      "oldPrice": null,
+      "available": true,
+      "colorDots": ["#0000FF"],
+      "image": "https://s34.picofile.com/file/8487011334/battrey_xiaomi_NIM_1161.jpg",
+      "link": "/product/Xiaomi-ZI7"
+    }
+  ]
+}
